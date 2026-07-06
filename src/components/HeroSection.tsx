@@ -35,7 +35,13 @@ export const HeroSection: React.FC = () => {
             Projects
           </button>
           <button 
-            onClick={() => handleScroll('about')} // Scrolls to bottom or about contact button
+            onClick={() => handleScroll('research')} 
+            className="text-[#D7E2EA] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] transition-opacity duration-200 hover:opacity-70"
+          >
+            Research
+          </button>
+          <button 
+            onClick={() => handleScroll('about')} // Scrolls to about section's contact button
             className="text-[#D7E2EA] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] transition-opacity duration-200 hover:opacity-70"
           >
             Contact
